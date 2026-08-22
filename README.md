@@ -64,6 +64,11 @@ flowchart LR
 | `silver` | Ubigeo corregido (padding a 6 dígitos), geografía canónica derivada por ubigeo, año/mes/cantidad tipados, duplicados **sumados** (no descartados — es un conteo, no un evento), particionado por `anio` | Tabla Delta particionada |
 | `gold` | Modelo dimensional: `fct_denuncias` (una fila = cantidad de denuncias de una modalidad, en un lugar, en un mes) + `dim_tiempo` + `dim_ubicacion` + `dim_modalidad` | Tablas Delta |
 
+**Evidencia del Workflow corriendo en Databricks (3/3 corridas exitosas):**
+
+<img width="1225" height="859" alt="image" src="https://github.com/user-attachments/assets/5edfc1b2-cc51-43c1-878d-4e88e66b44bf" />
+
+
 ## 4. Stack
 
 - **Procesamiento:** PySpark (DataFrame API) sobre Databricks Free Edition (compute serverless)
