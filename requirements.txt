@@ -1,0 +1,5 @@
+# Dependencias para el script de ingesta local (ingestion/download_pnp_dataset.py).
+# PySpark y Delta Lake NO van aqui a proposito: se usan dentro de Databricks
+# Free Edition, que ya los trae preinstalados -- no hace falta instalarlos
+# para correr los notebooks.
+requests==2.32.3

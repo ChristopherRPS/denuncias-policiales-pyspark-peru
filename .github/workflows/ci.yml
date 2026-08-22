@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias de lint
+        run: pip install ruff
+
+      - name: Lint (ingestion, notebooks, airflow_dag_reference)
+        run: ruff check ingestion/ notebooks/ airflow_dag_reference/
+
+      # No se corre pytest/pyspark contra Databricks real en CI: requeriria
+      # credenciales de un workspace pago. La logica de los notebooks se
+      # valida localmente antes de cada entrega (ver docs/architecture.md).

@@ -1,0 +1,5 @@
+[tool.ruff]
+# `spark`, `dbutils` y `display` los inyecta Databricks automaticamente en
+# tiempo de ejecucion dentro de un notebook -- no existen como imports en el
+# archivo, asi que ruff los marcaria como "undefined name" sin esto.
+builtins = ["spark", "dbutils", "display"]

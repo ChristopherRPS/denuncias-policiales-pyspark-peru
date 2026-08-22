@@ -1,0 +1,7 @@
+# Opcional: solo si quieres correr/probar la logica de los notebooks en tu
+# maquina local antes de subirla a Databricks (util para iterar mas rapido
+# que resubiendo notebooks al workspace en cada cambio). Requiere Java 17+
+# instalado localmente.
+-r requirements.txt
+pyspark==3.5.3
+delta-spark==3.2.0
